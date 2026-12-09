@@ -1,0 +1,6 @@
+[submodule "english"]
+	path = english
+	url = https://github.com/HANG-117/english.git
+[submodule "os"]
+	path = os
+	url = https://github.com/HANG-117/os.git
